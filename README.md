@@ -36,4 +36,5 @@ Climb through 3 tall levels, collect coins, stomp enemies, and defeat the summit
 1. Run:
    ./serve_web.ps1
 2. Open:
-   http://localhost:8000
+   http://127.0.0.1:8010
+3. This serves the built export directly, which matches what you will upload to itch.io.

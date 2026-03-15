@@ -1,3 +1,4 @@
+import asyncio
 import math
 import random
 from dataclasses import dataclass
@@ -1051,7 +1052,7 @@ class Game:
                 elif self.state == "playing" and event.key in (pygame.K_LSHIFT, pygame.K_RSHIFT):
                     self.player.request_dash()
 
-    def run(self):
+    async def run(self):
         while self.running:
             self.clock.tick(FPS)
             self.handle_events()
@@ -1067,9 +1068,10 @@ class Game:
                 self.draw_win_screen()
 
             pygame.display.flip()
+            await asyncio.sleep(0)
 
         pygame.quit()
 
 
 if __name__ == "__main__":
-    Game().run()
+    asyncio.run(Game().run())
