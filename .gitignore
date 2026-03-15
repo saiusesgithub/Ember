@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Pygbag build/cache
+web_src/build/web-cache/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
